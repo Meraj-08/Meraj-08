@@ -1,13 +1,13 @@
 # Md Meraj Alam
-<img align="right" width="150" alt="A stylized coder at a glowing terminal" src="https://user-images.githubusercontent.com/74038190/212751818-13da6fd2-27ca-45c4-9c64-3940ccfa6fd3.gif" />
+<img align="right" width="280" alt="A stylized coder at a glowing terminal" src="https://user-images.githubusercontent.com/74038190/212751818-13da6fd2-27ca-45c4-9c64-3940ccfa6fd3.gif" />
 
-AI & full-stack engineer. I build tools that let AI coding agents work together, and I ship open source every day.
+AI & full-stack engineer building tools that let AI coding agents work side by side. I ship open source every day.
 
-Lately I've been working on:
+**Lately at [Orchestrator.inc](https://github.com/OrchestratorInc/agent-orchestrator):**
 
-- **ACP chat integrations** — wiring coding agents into [one workspace](https://github.com/OrchestratorInc/agent-orchestrator): Grok Build, GitHub Copilot, Antigravity, Qwen Code, and Hermes
-- **The in-app PR view** — checks, comments, approvals, merge queues, and stacked PRs, without leaving the session
-- **Performance** — idle-friendly daemons so long-running agent sessions stay light
+- **ACP chat integrations** — Grok Build, GitHub Copilot, Antigravity, Qwen Code, and Hermes, all in one workspace
+- **In-app PR view** — checks, comments, approvals, merge queues, and stacked PRs without leaving the session
+- **Performance** — idle-friendly daemons that keep long-running agent sessions light
 
 Previously an SDE Intern at Amazon, on backend microservices and AWS infrastructure (CDK, ECS).
 
