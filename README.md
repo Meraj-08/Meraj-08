@@ -13,6 +13,6 @@ Previously an SDE Intern at Amazon, on backend microservices and AWS infrastruct
 
 **Stack** — TypeScript, Go, Python, Java, C++, React, Next.js, Node.js, SQLite, MongoDB, AWS, Docker
 
-[Portfolio](https://meraj-builds.vercel.app/) · [LinkedIn](https://in.linkedin.com/in/md-meraj-alam-4670272a6) · [X](https://x.com/Merajamz) · [LeetCode](https://leetcode.com/u/mdmeraj08/) · [Codeforces](https://codeforces.com/profile/Meraj0821) · [Email](mailto:mdmerajalam@gmail.com)
+[Portfolio](https://meraj-builds.vercel.app/) · [LinkedIn](https://in.linkedin.com/in/md-meraj-alam-4670272a6) · [X](https://x.com/Merajamz) · [LeetCode](https://leetcode.com/u/mdmeraj08/) · [Codeforces](https://codeforces.com/profile/Meraj0821) · [Email](mailto:mdmerajalam821@gmail.com)
 
 Off the keyboard, I'm usually deep in a documentary. - to make it look better
