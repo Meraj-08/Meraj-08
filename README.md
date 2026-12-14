@@ -26,5 +26,3 @@ Off the keyboard, I'm usually deep in a documentary.
 [![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?logo=leetcode&logoColor=black)](https://leetcode.com/u/mdmeraj08/) [![Codeforces](https://img.shields.io/badge/Codeforces-1F8ACB?logo=codeforces&logoColor=white)](https://codeforces.com/profile/Meraj0821)
 
 
----
-![Profile views](https://komarev.com/ghpvc/?username=Meraj-08&color=blueviolet&style=flat)
