@@ -2,7 +2,7 @@
 <h3 align="center">AI engineer who builds tools for coding agents, and ships every day</h3>
 
 <p align="center">
-  <img width="450" alt="David Martinez from Cyberpunk: Edgerunners in front of neon screens" src="https://media1.tenor.com/m/ucFXVEOIPgMAAAAC/david-david-martinez.gif">
+  <img src="./assets/rainy-city.gif" width="960" alt="Animated rain over a dark city under a red moon">
 </p>
 
 I'm an AI & full-stack engineer. I build tools that let AI coding agents work together, and I ship open source every day.
